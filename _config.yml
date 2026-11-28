@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Hongbin Chen"
   avatar           : "images/android-chrome-512x512.png"
-  bio              : "Ph.D. Student in Clinical Medical Engineering, NMU"
+  bio              : "Ph.D. Student in Clinical Medical Engineering, Nanjing Medical University"
   location         : "Nanjing, China"
   employer         :
   pubmed           : 
@@ -131,6 +131,8 @@ defaults:
 # Sass/SCSS
 sass:
   sass_dir: _sass
+  load_paths:
+    - _sass
   style: compressed # http://sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style
 
 
