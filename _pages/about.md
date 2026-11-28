@@ -69,10 +69,40 @@ redirect_from:
   }
 
 
+  .publication {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin: 1px 0 5px;
+  }
+  .publication-image {
+    flex: 0 0 40%;
+    max-width: 400px;
+    min-width: 0;
+  }
+  .publication-text {
+    flex: 1;
+    min-width: 0;
+  }
+  .publication-detail {
+    margin: 1px 0;
+    font-size: 1em;
+  }
+  @media (max-width: 600px) {
+    .publication {
+      flex-direction: column;
+      align-items: stretch;
+    }
+    .publication-image {
+      flex: auto;
+      width: 100%;
+      align-self: center;
+    }
+  }
   .pub-img-wrapper {
     position: relative;
-    float: left; 
-    margin: 0px 15px 10px 0px;
+    float: none;
+    margin: 0;
   }
   
 
@@ -124,14 +154,22 @@ Let's collaborate! I promise to reply to your email much faster than my deepest 
 # 🔥 News
 <div style="max-height: 200px; overflow-y: auto;">
 <ul>
-  <li><em>2026.10:</em> 🎉🎉 One paper was accepted by <strong>TAFFC</strong>, and three abstracts were accepted for the <a href="https://www.cei2026.com/en" target="_blank">4th CSIG Conference on Affective Intelligence (CEI 2026)</a>. I will attend the conference in Zhenjiang.</li>
+  <li><em>2026.12:</em> 🎉🎉 I will attend the Jiangsu Postgraduate Academic Innovation Forum on Medical and Engineering Intersection and give an oral presentation in Nanjing.</li>
+</ul>
+
+<ul>
+  <li><em>2026.10:</em> 🎉🎉 One paper was accepted by <strong>TAFFC</strong>.</li>
+</ul>
+
+<ul>
+  <li><em>2026.10:</em> 🎉🎉 Two abstracts were accepted for the <a href="https://www.cei2026.com/en" target="_blank">4th CSIG Conference on Affective Intelligence (CEI 2026)</a>. I will attend the conference in Zhenjiang.</li>
 </ul>
 
 <ul>
   <li><em>2026.07:</em> 🎉🎉 Attended CCAC 2026 in Wuhan, and the National Biomedical Engineering Innovation Design Competition in Hainan, achieving First Prize (top 5% of participants).</li>
 </ul>
 <ul>
-  <li><em>2026.06:</em> 🎉🎉 Completed my master’s midterm thesis defense!</li>
+  <li><em>2026.06:</em> 🎉🎉 Completed my master’s midterm thesis defense (which also doubles as my graduation defense—perks of the integrated master’s–Ph.D. track)!</li>
 </ul>
 <ul>
   <li><em>2026.05:</em> 🎉🎉 Attended BME2026 in Suzhou, and gave an Oral presentation!</li>
@@ -159,119 +197,130 @@ Let's collaborate! I promise to reply to your email much faster than my deepest 
 
 <hr>
 
-<dl>
-  <dt>
+<div class="publication">
+  <div class="publication-image">
     <div class="pub-img-wrapper">
       <span class="pub-badge">TAFFC 2026</span>
       <img width="400" src="../images/paper/MOFA-PLUS.png" alt="MOFA-PLUS">
     </div>
-  </dt>
-  <dd>
+  </div>
+  <div class="publication-text">
+  <div class="publication-detail">
     <a href="https://doi.org/10.1109/TAFFC.2026.3745611" class="publication-title">Modality Orthogonal Fusion with Alignment Framework for Multimodal Emotion Recognition
     </a>
-  </dd>
-  <dd><strong>Hongbin Chen</strong>, Rui Feng, Shuai Shi, Jinhui Wu, Jie Li, Wei Wang, Chunfeng Yang, Giancarlo Fortino, Raffaele Gravina, Jianqing Li*, Wentao Xiang*</dd>
-  <dd>IEEE Trans. on Affective Computing </dd>
-  <dd>
+  </div>
+  <div class="publication-detail"><strong>Hongbin Chen</strong>, Rui Feng, Shuai Shi, Jinhui Wu, Jie Li, Wei Wang, Chunfeng Yang, Giancarlo Fortino, Raffaele Gravina, Jianqing Li*, Wentao Xiang*</div>
+  <div class="publication-detail">IEEE Trans. on Affective Computing <strong>(TAFFC)</strong>, 2026</div>
+  <div class="publication-detail">
     <a href="https://github.com/MaitreChen/MOFA" target="_blank" style="text-decoration: none; color: #181717; font-weight: bold;">
       <i class="fab fa-github" style="font-size: 1.2em; margin-right: 5px;"></i>[Code & Project]
     </a>
-  </dd>
-</dl>
+  </div>
+  </div>
+</div>
 
 <hr>
 
-<dl>
-  <dt>
+<div class="publication">
+  <div class="publication-image">
     <div class="pub-img-wrapper">
       <span class="pub-badge">Preprint 2026</span>
       <img width="400" src="../images/paper/MECO.png" alt="MECO">
     </div>
-  </dt>
-  <dd>
+  </div>
+  <div class="publication-text">
+  <div class="publication-detail">
     <a href="https://arxiv.org/abs/2604.03050" class="publication-title">MECO: A Multimodal Dataset for Emotion and Cognitive Understanding in Older Adults
     </a>
-  </dd>
-  <dd><strong>Hongbin Chen</strong>, Jie Li, Wei Wang, Siyang Song, Xiao Gu, Jianqing Li*, Wentao Xiang*</dd>
-  <dd>Preprint</dd>
-  <dd>
+  </div>
+  <div class="publication-detail"><strong>Hongbin Chen</strong>, Jie Li, Wei Wang, Siyang Song, Xiao Gu, Jianqing Li*, Wentao Xiang*</div>
+  <div class="publication-detail">Preprint</div>
+  <div class="publication-detail">
     <a href="https://maitrechen.github.io/meco-page/" target="_blank" style="text-decoration: none; color: #181717; font-weight: bold;">
       <i class="fab fa-github" style="font-size: 1.2em; margin-right: 5px;"></i>[Code & Project]
     </a>
-  </dd>
-</dl>
+  </div>
+  </div>
+</div>
 
 
 <hr>
 
-<dl>
-  <dt>
+<div class="publication">
+  <div class="publication-image">
     <div class="pub-img-wrapper">
       <span class="pub-badge">JBHI 2026</span>
       <img width="400" src="../images/paper/DiVA.png" alt="DiVA">
     </div>
-  </dt>
-  <dd>
+  </div>
+  <div class="publication-text">
+  <div class="publication-detail">
     <a href="https://doi.org/10.1109/JBHI.2026.3679693" class="publication-title">Towards Cognitive Impairment Screening in Elderly Communities with Audio-Visual Modal Disentangled Representation Learning
     </a>
-  </dd>
-  <dd>Rui Feng, <strong>Hongbin Chen</strong>, Yihao Yao, Liuyu Wu, Tao Liang, Wentao Xiang, Jie Li, Chu Kiong Loo, Junxiao Yu*, Wei Wang*, Jianqing Li*</dd>
-  <dd>Journal of Biomedical and Health Informatics <strong>(JBHI)</strong>, 2026</dd>
-  <dd>
+  </div>
+  <div class="publication-detail">Rui Feng, <strong>Hongbin Chen</strong>, Yihao Yao, Liuyu Wu, Tao Liang, Wentao Xiang, Jie Li, Chu Kiong Loo, Junxiao Yu*, Wei Wang*, Jianqing Li*</div>
+  <div class="publication-detail">Journal of Biomedical and Health Informatics <strong>(JBHI)</strong>, 2026</div>
+  <div class="publication-detail">
     <a href="https://github.com/FengRui1998/DiVA" target="_blank" style="text-decoration: none; color: #181717; font-weight: bold;">
       <i class="fab fa-github" style="font-size: 1.2em; margin-right: 5px;"></i>[Code & Project]
     </a>
-  </dd>
-</dl>
+  </div>
+  </div>
+</div>
 
 
 <hr>
 
-<dl>
-  <dt>
+<div class="publication">
+  <div class="publication-image">
     <div class="pub-img-wrapper">
       <span class="pub-badge">TAFFC 2026</span>
       <img width="400" src="../images/paper/ES-DPNet.jpg" alt="ES-DPNet">
     </div>
-  </dt>
-  <dd>
+  </div>
+  <div class="publication-text">
+  <div class="publication-detail">
     <a href="https://doi.org/10.1109/TAFFC.2026.3679686" class="publication-title">Facial Expression Recognition for Chinese Elderly Using Edge and Semantic features Dual Path Network with Two-step Transfer Learning
     </a>
-  </dd>
-  <dd>Keke Shi<sup>&dagger;</sup>, <strong>Hongbin Chen<sup>&dagger;</sup></strong>, Keshu Cai, Jinhui Wu, Wei Wang, Jie Li, Bin Liu, Liangcheng Qu, Kuiying Yin, Pasquale Molinaro, Giancarlo Fortino, Jianqing Li, Wentao Xiang*</dd>
-  <dd>IEEE Trans. on Affective Computing <strong>(TAFFC)</strong>, 2026</dd>
-  <dd>
+  </div>
+  <div class="publication-detail">Keke Shi<sup>&dagger;</sup>, <strong>Hongbin Chen<sup>&dagger;</sup></strong>, Keshu Cai, Jinhui Wu, Wei Wang, Jie Li, Bin Liu, Liangcheng Qu, Kuiying Yin, Pasquale Molinaro, Giancarlo Fortino, Jianqing Li, Wentao Xiang*</div>
+  <div class="publication-detail">IEEE Trans. on Affective Computing <strong>(TAFFC)</strong>, 2026</div>
+  <div class="publication-detail">
     <a href="https://github.com/Codenewwer/feresdpnet" target="_blank" style="text-decoration: none; color: #181717; font-weight: bold;">
       <i class="fab fa-github" style="font-size: 1.2em; margin-right: 5px;"></i>[Code & Project]
     </a>
-  </dd>
-</dl>
+  </div>
+  </div>
+</div>
 
 <hr>
 
-<dl>
-  <dt>
+<div class="publication">
+  <div class="publication-image">
     <div class="pub-img-wrapper">
       <span class="pub-badge">PRCV 2025</span>
       <img width="400" src="../images/paper/MOFA.jpg" alt="MOFA">
     </div>
-  </dt>
-  <dd>
+  </div>
+  <div class="publication-text">
+  <div class="publication-detail">
     <a href="https://link.springer.com/chapter/10.1007/978-981-95-5567-3_29" class="publication-title">MOFA: Modality-Orthogonalized Fusion Architecture for Multimodal Emotion Recognition
     </a>
-  </dd>
-  <dd><strong>Hongbin Chen</strong>, Rui Feng, Jie Li, Wei Wang, Jianqing Li*, Wentao Xiang*</dd>
-  <dd>Chinese Conference on Pattern Recognition and Computer Vision <strong>(PRCV)</strong>, 2025</dd>
-    <dd>
+  </div>
+  <div class="publication-detail"><strong>Hongbin Chen</strong>, Rui Feng, Jie Li, Wei Wang, Jianqing Li*, Wentao Xiang*</div>
+  <div class="publication-detail">Chinese Conference on Pattern Recognition and Computer Vision <strong>(PRCV)</strong>, 2025</div>
+    <div class="publication-detail">
     <a href="https://github.com/MaitreChen/MOFA" target="_blank" style="text-decoration: none; color: #181717; font-weight: bold;">
       <i class="fab fa-github" style="font-size: 1.2em; margin-right: 5px;"></i>[Code & Project]
     </a>
-  </dd>
-</dl>
+  </div>
+  </div>
+</div>
 <hr>
 
 
 # 🎤 Talks
+- *2026.12* Jiangsu Postgraduate Academic Innovation Forum on Medical and Engineering Intersection, Nanjing. **Oral Presentation**.
 - *2026.05* Chinese Biomedical Engineering Conference, Suzhou. **Oral Presentation**.
 - *2026.04* Sharing on "My Research Journey", Future Society. **Invited Talk**.
 - *2025.06* Chinese Biomedical Engineering Conference, Suzhou. **Oral Presentation**.
