@@ -154,7 +154,11 @@ Let's collaborate! I promise to reply to your email much faster than my deepest 
 # 🔥 News
 <div style="max-height: 200px; overflow-y: auto;">
 <ul>
-  <li><em>2026.12:</em> 🎉🎉 I will attend the Jiangsu Postgraduate Academic Innovation Forum on Medical and Engineering Intersection and give an oral presentation in Nanjing.</li>
+  <li><em>2026.12:</em> 🎉🎉 One paper was accepted by <strong>TMI</strong>. </li>
+</ul>
+
+<ul>
+  <li><em>2026.12:</em> 🎉🎉 I will attend the Jiangsu Postgraduate Academic Innovation Forum on Medical and Engineering Intersection and give an Oral and Poster presentation in Nanjing.</li>
 </ul>
 
 <ul>
@@ -162,7 +166,7 @@ Let's collaborate! I promise to reply to your email much faster than my deepest 
 </ul>
 
 <ul>
-  <li><em>2026.10:</em> 🎉🎉 Two abstracts were accepted for the <a href="https://www.cei2026.com/en" target="_blank">4th CSIG Conference on Affective Intelligence (CEI 2026)</a>. I will attend the conference in Zhenjiang.</li>
+  <li><em>2026.10:</em> 🎉🎉 Two abstracts were accepted for the <a href="https://www.cei2026.com/en" target="_blank">4th CSIG Conference on Affective Intelligence (CEI 2026)</a>. Attended CEI 2026 in Zhenjiang.</li>
 </ul>
 
 <ul>
@@ -196,6 +200,30 @@ Let's collaborate! I promise to reply to your email much faster than my deepest 
 &dagger;: equal contribution, * : corresponding author
 
 <hr>
+
+<div class="publication">
+  <div class="publication-image">
+    <div class="pub-img-wrapper">
+      <span class="pub-badge">TMI 2027</span>
+      <img width="400" src="../images/paper/PDGGIF.png" alt="PDGGIF">
+    </div>
+  </div>
+  <div class="publication-text">
+    <div class="publication-detail">
+      <a href="https://doi.org/10.1109/TMI.2026.3760561" class="publication-title">Progressive Dose-Gradient Guided Image Fusion Network for Standard-Dose CE-MRI Synthesis from 5% Gadolinium Dose</a>
+    </div>
+    <div class="publication-detail">Xiaokun Zhou&dagger;, Yue Xu&dagger;, <strong>Hongbin Chen</strong>, Wei Jiang, Da Cao, Jie Li, Wentao Xiang, Bin Liu, Xiuhan Li, Chuanbing Wang*, Wei Wang*, Giancarlo Fortino</div>
+    <div class="publication-detail">IEEE Trans. on Medical Imaging <strong>(TMI)</strong>, 2027</div>
+    <div class="publication-detail">
+      <a href="XXX" target="_blank" style="text-decoration: none; color: #181717; font-weight: bold;">
+        <i class="fab fa-github" style="font-size: 1.2em; margin-right: 5px;"></i>[Code]
+      </a>
+    </div>
+  </div>
+</div>
+
+<hr>
+
 
 <div class="publication">
   <div class="publication-image">
